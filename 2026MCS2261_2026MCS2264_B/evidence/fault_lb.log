@@ -1,0 +1,10 @@
+Load balancer
+Config: config.json
+Algorithm: inflight
+Listening on 127.0.0.1:8000
+
+Forwarded request counts:
+backend1: 974
+backend2: 1513
+backend3: 1401
+backend4: 1119

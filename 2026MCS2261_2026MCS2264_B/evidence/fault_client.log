@@ -1,0 +1,8 @@
+Workload files: 9
+Seeding server...
+Seeding completed
+Starting load test with 8 client threads
+Total requests: 5000
+Load completed
+Successful requests: 4996
+Failed requests: 4

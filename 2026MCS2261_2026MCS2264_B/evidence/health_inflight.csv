@@ -1,0 +1,9 @@
+timestamp,backend,status,rtt_ms,queue_depth
+1790363984031,backend3,healthy,0,0
+1790363984031,backend2,healthy,0,0
+1790363984031,backend4,healthy,0,0
+1790363984031,backend1,healthy,0,0
+1790363985044,backend2,healthy,0,0
+1790363985044,backend1,healthy,0,0
+1790363985044,backend4,healthy,0,0
+1790363985044,backend3,healthy,0,0

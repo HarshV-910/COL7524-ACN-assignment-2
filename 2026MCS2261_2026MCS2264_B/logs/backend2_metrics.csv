@@ -1,0 +1,4 @@
+request_id,op,filename,bytes,rounds,forfeited_bytes,arrival_ns,start_ns,finish_ns
+4,GET,medium3.txt,30709,4,130,67465068604,67465084734,67465305014
+3,GET,small3.txt,982,1,0,67464964298,67465035730,67465338224
+7,GET,medium1.txt,30674,4,74,67468093931,67468103596,67468425580
